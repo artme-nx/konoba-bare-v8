@@ -1,0 +1,89 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-stone-50: #F8F3E7;
+  --primitive-color-stone-100: #EFE7D4;
+  --primitive-color-stone-300: #CDBFA0;
+  --primitive-color-stone-500: #8A7C64;
+  --primitive-color-stone-700: #4A4033;
+  --primitive-color-stone-900: #1F1810;
+  --primitive-color-stone-950: #14100A;
+  --primitive-color-sea-300: #6FB8BE;
+  --primitive-color-sea-500: #1F7A82;
+  --primitive-color-sea-700: #134D54;
+  --primitive-color-sea-900: #0B2E33;
+  --primitive-color-rope-300: #D9BD8C;
+  --primitive-color-rope-500: #AD8752;
+  --primitive-color-rope-700: #7A5C34;
+  --primitive-color-terracotta-300: #E3A47C;
+  --primitive-color-terracotta-500: #C2683F;
+  --primitive-color-terracotta-600: #A84B27;
+  --primitive-font-display: var(--font-newsreader), 'Newsreader', Georgia, serif;
+  --primitive-font-sans: var(--font-inter), Inter, system-ui, sans-serif;
+  --primitive-font-mono: var(--font-plex-mono), 'IBM Plex Mono', 'SF Mono', monospace;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-settle: 1.2s;
+  --primitive-motion-duration-sway: 6s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-swell: cubic-bezier(0.45, 0, 0.25, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.22em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #EFE7D4;
+  --foreground: #14100A;
+  --card: #F8F3E7;
+  --card-foreground: #14100A;
+  --popover: #F8F3E7;
+  --popover-foreground: #14100A;
+  --primary: #134D54;
+  --primary-foreground: #F8F3E7;
+  --secondary: #CDBFA0;
+  --secondary-foreground: #14100A;
+  --muted: #CDBFA0;
+  --muted-foreground: #8A7C64;
+  --accent: #C2683F;
+  --accent-foreground: #F8F3E7;
+  --destructive: #A84B27;
+  --border: #CDBFA0;
+  --input: #CDBFA0;
+  --ring: #1F7A82;
+  --radius: 0.2rem;
+  --sea: #1F7A82;
+  --sea-deep: #0B2E33;
+  --rope: #AD8752;
+  --rope-dim: #7A5C34;
+  --rope-light: #D9BD8C;
+  --terracotta: #C2683F;
+  --surface-line: #CDBFA0;
+  --type-display: var(--font-newsreader), 'Newsreader', Georgia, serif;
+  --type-body: var(--font-inter), Inter, system-ui, sans-serif;
+  --type-label: var(--font-plex-mono), 'IBM Plex Mono', 'SF Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-swell: cubic-bezier(0.45, 0, 0.25, 1);
+  --duration-micro: 180ms;
+  --duration-base: 320ms;
+  --duration-settle: 1.2s;
+  --duration-sway: 6s;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --net-strand-color: #AD8752;
+  --net-strand-color-dim: #7A5C34;
+  --net-knot-color: #7A5C34;
+  --net-cell-bg: #F8F3E7;
+  --net-cell-border: #AD8752;
+  --button-primary-bg: #C2683F;
+  --button-primary-fg: #F8F3E7;
+  --button-primary-hover-bg: #A84B27;
+  --button-ghost-border: #8A7C64;
+  --button-ghost-hover-border: #134D54;
+}
